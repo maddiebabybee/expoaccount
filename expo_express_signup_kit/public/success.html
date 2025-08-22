@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>You're set</title>
+  <style>body{font-family:system-ui;padding:40px;text-align:center}</style>
+</head>
+<body>
+  <h1>You’re set ✅</h1>
+  <p>Show this email to the cashier: <strong id="em"></strong></p>
+  <script>
+    const p = new URLSearchParams(location.search);
+    document.getElementById('em').textContent = p.get('e') || '';
+  </script>
+</body>
+</html>
